@@ -1,3 +1,5 @@
+> 📄 **Looking for more details on the tech stack?** The repository includes a comprehensive document covering the tech stack in the view of the project as a whole — see [`Docs/techstack.md`](https://github.com/Etown-CS/JayWiki/blob/main/Docs/techstack.md).
+
 ## Frontend
  
 ![Angular](https://img.shields.io/badge/Angular-17+-DD0031?style=for-the-badge&logo=angular&logoColor=white) – Component-based SPA framework; standalone components throughout
