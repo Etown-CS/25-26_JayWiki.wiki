@@ -1,4 +1,4 @@
-# Welcome to the JayWiki Wiki!
+# Welcome to the JayWiki's Wiki!
  
 ## App Idea
  
