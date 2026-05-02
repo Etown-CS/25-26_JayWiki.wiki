@@ -187,6 +187,8 @@ The app will be available at **http://localhost:4200**.
  
 ## Troubleshooting
  
+> 📄 **Encountered something unexpected?** The repository includes a full record of non-obvious gotchas, configuration surprises, and hard-won fixes from development — see [`Docs/LESSONS_LEARNED.md`](https://github.com/Etown-CS/JayWiki/blob/main/Docs/LESSONS_LEARNED.md).
+ 
 **Cannot connect to Azure SQL Database**
 - Add your local IP to the SQL Server firewall in the Azure Portal
 - Verify the connection string in `.env` is correct (no unescaped special characters in the password)
@@ -204,3 +206,4 @@ The app will be available at **http://localhost:4200**.
 **Frontend shows blank page after deployment**
 - Angular 17+ outputs to `dist/frontend/browser`, not `dist/frontend`
 - Check that `output_location` in your Static Web Apps workflow is set to `dist/frontend/browser`
+ 
